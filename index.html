@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7fb" />
+    <meta
+      name="description"
+      content="Learn Java at your own pace with friendly lessons, hands-on examples, and a clear path from beginner to advanced."
+    />
+    <title>Java Club — Learn Java, one idea at a time</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#" aria-label="Java Club home">
+          <span class="brand-mark" aria-hidden="true"><span>&lt;</span><span>/&gt;</span></span>
+          <span>java<span class="brand-light">club</span></span>
+        </a>
+
+        <div class="sidebar-label">YOUR SPACE</div>
+        <nav class="main-nav">
+          <a class="nav-link active" href="#learn" aria-current="page">
+            <span class="nav-icon" aria-hidden="true">⌂</span> Learn
+          </a>
+          <a class="nav-link" href="#path">
+            <span class="nav-icon nav-icon-path" aria-hidden="true">◉</span> My learning path
+          </a>
+        </nav>
+
+        <div class="sidebar-label explore-label">EXPLORE</div>
+        <nav class="main-nav">
+          <a class="nav-link" href="#lessons">
+            <span class="nav-icon" aria-hidden="true">▤</span> All lessons
+          </a>
+          <a class="nav-link" href="#practice">
+            <span class="nav-icon" aria-hidden="true">✳</span> Practice
+          </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="side-progress">
+            <div class="side-progress-top">
+              <span class="side-progress-icon" aria-hidden="true">✦</span>
+              <span>Your progress</span>
+            </div>
+            <div class="side-progress-count"><span id="sidebar-completed">0</span><span> / 9 lessons</span></div>
+            <div class="progress-track"><span id="sidebar-progress"></span></div>
+            <p>Every great developer started somewhere.</p>
+          </div>
+          <div class="sidebar-footer">
+            <span class="avatar">J</span>
+            <span class="footer-user"><strong>Java learner</strong><small>Curious by nature</small></span>
+            <span class="footer-menu" aria-hidden="true">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <main id="learn" class="main-content">
+        <header class="topbar">
+          <div class="breadcrumb"><span>My learning space</span><span class="breadcrumb-slash">/</span><strong>Learn</strong></div>
+          <div class="topbar-right">
+            <span class="streak"><span aria-hidden="true">✦</span> <strong id="top-completed">0</strong> lessons done</span>
+            <button class="help-button" type="button" aria-label="About Java Club" title="A friendly place to learn Java">?</button>
+          </div>
+        </header>
+
+        <div class="page-content">
+          <section class="welcome-card" aria-labelledby="welcome-title">
+            <div class="welcome-copy">
+              <span class="eyebrow"><span class="sparkle" aria-hidden="true">✦</span> YOUR JAVA JOURNEY</span>
+              <h1 id="welcome-title">Big ideas.<br /><span>One line at a time.</span></h1>
+              <p>Learn Java your way, at your pace. No pressure, just progress.</p>
+              <a class="primary-button" href="#path">Pick up where you left off <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="welcome-art" aria-hidden="true">
+              <div class="art-orbit orbit-one"></div>
+              <div class="art-orbit orbit-two"></div>
+              <div class="art-spark spark-one">✦</div>
+              <div class="art-spark spark-two">✳</div>
+              <div class="code-float">
+                <div class="code-float-top"><span></span><span></span><span></span><small>hello.java</small></div>
+                <div class="code-lines">
+                  <p><i>01</i> <b class="code-purple">class</b> <b class="code-white">Hello</b> <span>{</span></p>
+                  <p><i>02</i> &nbsp; <b class="code-purple">public static void</b></p>
+                  <p><i>03</i> &nbsp; <b class="code-mint">main</b><span>(String[] args) {</span></p>
+                  <p><i>04</i> &nbsp; &nbsp; System.out.println(<b class="code-yellow">"Hello!"</b>);</p>
+                  <p><i>05</i> &nbsp; <span>}</span></p>
+                  <p><i>06</i> <span>}</span></p>
+                </div>
+                <div class="code-success"><span>✓</span> You're going to do great</div>
+              </div>
+              <div class="art-pill"><span>☕</span> Made for curious minds</div>
+            </div>
+          </section>
+
+          <section class="path-section" id="path" aria-labelledby="path-title">
+            <div class="section-heading">
+              <div>
+                <span class="section-kicker">FIND YOUR NEXT STEP</span>
+                <h2 id="path-title">Choose your level</h2>
+                <p class="section-subtitle">Start where you are. You can switch paths any time.</p>
+              </div>
+              <span class="lesson-count" id="lesson-count">3 lessons</span>
+            </div>
+            <div class="level-picker" role="tablist" aria-label="Java skill level">
+              <button class="level-tab selected" type="button" role="tab" aria-selected="true" data-level="beginner">
+                <span class="level-emoji">🌱</span><span><strong>Beginner</strong><small>Start with the basics</small></span><span class="tab-arrow">→</span>
+              </button>
+              <button class="level-tab" type="button" role="tab" aria-selected="false" data-level="intermediate">
+                <span class="level-emoji">🌿</span><span><strong>Intermediate</strong><small>Build on what you know</small></span><span class="tab-arrow">→</span>
+              </button>
+              <button class="level-tab" type="button" role="tab" aria-selected="false" data-level="advanced">
+                <span class="level-emoji">🌳</span><span><strong>Advanced</strong><small>Go deeper with Java</small></span><span class="tab-arrow">→</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="lesson-area" id="lessons" aria-label="Lessons and selected lesson">
+            <div class="lesson-list-column">
+              <div class="list-heading">
+                <div><h2 id="level-heading">Start with the basics</h2><p id="level-description">A friendly introduction to writing your first Java programs.</p></div>
+                <span class="path-label" id="path-label">LEVEL 01</span>
+              </div>
+              <div class="lesson-list" id="lesson-list"></div>
+              <div class="gentle-note"><span aria-hidden="true">☁</span><p><strong>No rush, no wrong pace.</strong><br />Your progress saves automatically on this device.</p></div>
+            </div>
+
+            <article class="lesson-detail" id="practice" aria-live="polite">
+              <div id="lesson-detail-content"></div>
+            </article>
+          </section>
+
+          <footer class="page-footer">
+            <span>Built for your curiosity <span class="footer-heart">♥</span></span>
+            <span>Java Club <span class="footer-dot">·</span> A little progress goes a long way</span>
+          </footer>
+        </div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
